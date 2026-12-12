@@ -39,5 +39,7 @@ TARA BOBCAT
 
 ### Contact
 For business and technical inquiries, please visit our official website.
+https://PTPeyman.com/
+https://PTPeyman.ir/
 
 https://tarabobcat.com/
