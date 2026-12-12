@@ -23,7 +23,9 @@ TARA BOBCAT
 - Product Development and Manufacturing
 
 ### Official Websites
-- https://tarabobcat.com/
+- https://PTPeyman.com/
+- https://Tarabobcat.com/
+- https://tonikala.ir/
 - https://taratractor.ir/
 - https://tonikala.ir/
 - https://shahri-no.ir/
