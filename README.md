@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**peymanjalalizadeh-creator/peymanjalalizadeh-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Peyman Jalalizadeh
 
-Here are some ideas to get you started:
+### Industrial Equipment Designer | Manufacturing & Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Founder and Engineering Lead at Paydar Tajhiz Peyman.
+
+I work in the design, development and manufacturing of industrial attachments and equipment for:
+- Bobcat Skid Steer Loaders
+- Backhoe Loaders
+- Tractors
+- Wheel Loaders
+- Mini Excavators
+
+### Brand
+TARA BOBCAT
+
+### Areas of Expertise
+- Industrial Attachment Design
+- Hydraulic Equipment
+- Agricultural Machinery Attachments
+- Municipal and Road Maintenance Equipment
+- Product Development and Manufacturing
+
+### Official Websites
+- https://tarabobcat.com/
+- https://taratractor.ir/
+- https://tonikala.ir/
+- https://shahri-no.ir/
+
+### GitHub Projects
+- TARA BOBCAT
+- Bobcat Attachments
+- Tractor Attachments
+- Industrial Sweepers
+- Snow Removal Equipment
+
+### Contact
+For business and technical inquiries, please visit our official website.
+
+https://tarabobcat.com/
