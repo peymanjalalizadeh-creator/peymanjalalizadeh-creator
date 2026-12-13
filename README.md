@@ -41,8 +41,17 @@ TARA BOBCAT
 For business and technical inquiries, please visit our official website.
 https://PTPeyman.com/
 https://PTPeyman.ir/
-
 https://tarabobcat.com/
+
+### Connect With Us | ارتباط با ما
+
+**Paydar Tajhiz Peyman | پایدار تجهیز پیمان**
+
+- Instagram: [@PTPeyman.co](https://www.instagram.com/PTPeyman.co/)
+- Instagram: [@tara.bobcat](https://www.instagram.com/tara.bobcat/)
+- Telegram: [@PTPeyman](https://t.me/PTPeyman)
+- Website: [TARA BOBCAT](https://tarabobcat.com/)
+
 
 
 ## My Projects
